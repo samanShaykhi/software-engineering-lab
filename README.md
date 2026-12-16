@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# software-engineering-lab
-Practical software engineering lessons, experiments and projects.
-=======
 # 🛠️ Welcome to the Software Engineering Workshop!
 
 Hey everyone — welcome to the Software Engineering Workshop! 👋
