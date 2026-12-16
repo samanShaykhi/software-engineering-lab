@@ -41,4 +41,3 @@ In this workshop, to work through real problems and build practical examples, we
 Okay, enough talking! 😄
 
 **Let's dive into the first lesson...**
->>>>>>> f4befdf (docs: add bilingual README for software engineering workshop)
